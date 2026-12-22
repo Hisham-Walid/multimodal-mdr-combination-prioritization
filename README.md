@@ -8,8 +8,8 @@ The implementation uses TensorFlow/Keras and compares modality-specific baseline
 
 ## Project files
 
-- `bonus_project_dl.ipynb` — executable Jupyter notebook containing data generation, models, training, and evaluation.
-- `bonus_project_dl.pdf` — rendered project report.
+- `multimodal_mdr_synergy_model.ipynb` — executable Jupyter notebook containing data generation, models, training, and evaluation.
+- `multimodal_mdr_synergy_report.pdf` — rendered project report.
 
 ## Model overview
 
@@ -26,7 +26,7 @@ Create a Python environment and install the dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Then open `bonus_project_dl.ipynb` in JupyterLab, Jupyter Notebook, or Google Colab and run the cells in order. Keep `QUICK = True` for a short test run; use `QUICK = False` for the full comparison.
+Then open `multimodal_mdr_synergy_model.ipynb` in JupyterLab, Jupyter Notebook, or Google Colab and run the cells in order. Keep `QUICK = True` for a short test run; use `QUICK = False` for the full comparison.
 
 ## Evaluation design
 
